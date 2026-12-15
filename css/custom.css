@@ -1,0 +1,15 @@
+/* Identitas Roti Pagi: cokelat kulit roti, krem, font Playfair Display + Nunito */
+.bg-cream { background: #fbf4e8; }
+.navbar-brand { font-family: "Playfair Display", serif; font-size: 1.5rem; }
+header.masthead { background-size: cover; background-position: center; background-color: #3b2314; }
+#mainNav .dropdown-item:active { background: #7a4a21; }
+section { scroll-margin-top: 4.5rem; }
+.intro { max-width: 40rem; }
+.order-form .btn { width: 100%; }
+.form-label { font-weight: 700; }
+.price { font-family: "Playfair Display", serif; font-size: 2rem; color: #7a4a21; }
+.portfolio-box { display: block; }
+#portfolio .portfolio-box img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #e8d9c4; }
+.product-label { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 1rem; }
+footer { background: #3b2314; color: #f3e6d3; }
+footer a { color: #ffd9a0; }
